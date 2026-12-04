@@ -87,5 +87,3 @@ Toma pantallazos de cada paso para el documento Word.
 ## Enlaces de los repositorios
 - Repositorio por consola: _(pegar enlace)_
 - Repositorio con VS Code: _(pegar enlace)_
-
-Repositorio 2 creado con la extensión de VS Code (rama geidy).
